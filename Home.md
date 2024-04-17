@@ -29,10 +29,14 @@ Wanneer je de JavaScript uitzet op de website kan je niet meer met google, apple
 
 De hoverdropdown om je catogerie uit te kiezen die werkt niet, maar je kan deze nog wel onderaan de pagina vinden
 
+Maar wanneer ik filters wil gebruiken kan ik deze pop up niet openen, dus dan werkt de site niet echt
+
 Met js:
+
 ![image](https://github.com/koeenm/-Sprint-10-break-the-web/assets/144009715/c9bf6c63-a363-4eeb-a4cb-4a2de6334801)
 
 Zonder js:
+
 ![image](https://github.com/koeenm/-Sprint-10-break-the-web/assets/144009715/f0d98f55-dba4-4135-b5d5-e01fde0ac27f)
 
 Daarbij worden de plaatjes op de site niet geladen, van de algemene content. Maar de kleding items die verkocht worden, die kan je nog wel zien

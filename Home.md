@@ -49,6 +49,10 @@ Zonder js:
 
 ![image](https://github.com/koeenm/-Sprint-10-break-the-web/assets/144009715/6da438de-4cc4-492e-b1f6-5a7125260328)
 
+# Adblocker
+
+Qua snelheid merk ik geen verschil wanneer ik een adblocker aan of uit heb staan, ook is er niet sprake van een layout shift wanneer dit aan of uit staat aangezien er sowieso geen ads op deze site staan
+
 
 
 

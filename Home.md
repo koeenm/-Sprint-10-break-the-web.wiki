@@ -23,5 +23,28 @@ De tijd tussen de first contentful paint en de tijd wanneer dit allemaal interac
 
 Op desktop is de site een stuk sneller en gaat de score met ruim twintig omhoog. De eerst content staat nu in het groen en de grootste content in het oranje. Ook is de totale tijd tussen de eerste content en de mogelijkheid hiermee te interacten een stuk sneller dan eerst 5,300 ms naar 1,670 ms.
 
+# JavaScript
+
+Wanneer je de JavaScript uitzet op de website kan je niet meer met google, apple of facebook inloggen. 
+
+De hoverdropdown om je catogerie uit te kiezen die werkt niet, maar je kan deze nog wel onderaan de pagina vinden
+
+Met js:
+![image](https://github.com/koeenm/-Sprint-10-break-the-web/assets/144009715/c9bf6c63-a363-4eeb-a4cb-4a2de6334801)
+
+Zonder js:
+![image](https://github.com/koeenm/-Sprint-10-break-the-web/assets/144009715/f0d98f55-dba4-4135-b5d5-e01fde0ac27f)
+
+Daarbij worden de plaatjes op de site niet geladen, van de algemene content. Maar de kleding items die verkocht worden, die kan je nog wel zien
+
+Met js:
+
+![image](https://github.com/koeenm/-Sprint-10-break-the-web/assets/144009715/06c24768-f6c3-47b1-8a29-3317f1f71c1b)
+
+Zonder js:
+
+![image](https://github.com/koeenm/-Sprint-10-break-the-web/assets/144009715/6da438de-4cc4-492e-b1f6-5a7125260328)
+
+
 
 

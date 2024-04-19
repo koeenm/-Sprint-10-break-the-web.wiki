@@ -53,6 +53,16 @@ Zonder js:
 
 Qua snelheid merk ik geen verschil wanneer ik een adblocker aan of uit heb staan, ook is er niet sprake van een layout shift wanneer dit aan of uit staat aangezien er sowieso geen ads op deze site staan
 
+### Smikkelhoekje
+
+Met javascript:
+
+
+Zonder javascript:
+![image](https://github.com/koeenm/-Sprint-10-break-the-web/assets/144009715/5b8874bd-380b-4708-9acc-4ef4661f3b9d)
+
+
+
 
 
 

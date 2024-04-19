@@ -15,7 +15,8 @@ Het eerste punt 'FCP', ofwel First Contentful Paint, geeft de tijd hoelang het d
 
 Hierna krijg je het grootste plaatje of tekst dat ingeladen moet word, de test geeft aan hier 5,9 seconden over gedaan te hebben. Maar net als de first contentful paint heb ik bij deze largest contentful paint zelf geen probleem met de laadtijd van de website.
 
-De tijd tussen de first contentful paint en de tijd wanneer dit allemaal interactief is 5,300 ms wat ook dus traag is.
+Wanneer je de website op een traag netwerk gebruikt, laad de footer eerst en dan verschillende andere sections. Geen goede layout shifts
+
 
 # Testbevindingen desktop
 

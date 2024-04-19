@@ -27,6 +27,8 @@ Op desktop is de site een stuk sneller en gaat de score met ruim twintig omhoog.
 
 Wanneer je de JavaScript uitzet op de website kan je niet meer met google, apple of facebook inloggen. 
 
+![image](https://github.com/koeenm/-Sprint-10-break-the-web/assets/144009715/5874e2db-c6f7-4159-9301-eea69f6e669a)
+
 De hoverdropdown om je catogerie uit te kiezen die werkt niet, maar je kan deze nog wel onderaan de pagina vinden
 
 Maar wanneer ik filters wil gebruiken kan ik deze pop up niet openen, dus dan werkt de site niet echt

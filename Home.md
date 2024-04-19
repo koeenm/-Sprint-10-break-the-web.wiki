@@ -56,7 +56,7 @@ Qua snelheid merk ik geen verschil wanneer ik een adblocker aan of uit heb staan
 ### Smikkelhoekje
 
 Met javascript:
-
+![image](https://github.com/koeenm/-Sprint-10-break-the-web/assets/144009715/c08cc003-d32f-4ee9-92f5-384c6e743a2c)
 
 Zonder javascript:
 ![image](https://github.com/koeenm/-Sprint-10-break-the-web/assets/144009715/5b8874bd-380b-4708-9acc-4ef4661f3b9d)
